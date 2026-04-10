@@ -1,0 +1,21 @@
+review_number,Asset Damage,Theft & Loss,Service Non-Fulfillment,Timing & Delays,Financial Extortion,Customer Support Failure,On ground staff Incompetence,Packing Material Quality,Vendor and Labor Behaviour,Inadequate Logistics and Resources
+760,False,False,False,False,False,False,False,False,False,False
+761,False,True,False,False,False,True,False,False,False,False
+762,True,True,False,False,False,True,False,False,False,False
+763,False,False,False,False,False,True,False,False,False,False
+764,False,False,False,True,False,False,False,False,True,False
+765,True,True,False,True,False,True,False,False,True,True
+766,True,False,False,False,False,True,False,False,True,False
+767,True,False,False,False,False,True,False,False,False,False
+768,True,False,False,False,False,True,False,True,False,False
+769,True,False,False,False,False,True,False,True,False,False
+770,True,False,False,False,True,True,False,False,True,False
+771,True,True,False,False,False,True,True,True,False,False
+772,True,False,True,False,False,True,False,False,False,True
+773,True,False,False,True,False,True,False,True,False,False
+774,True,True,False,True,False,True,False,False,False,False
+775,True,False,False,False,False,False,True,False,False,False
+776,True,False,False,False,True,False,True,False,False,False
+777,False,True,False,False,False,True,False,False,False,False
+778,True,False,False,True,True,True,True,True,False,False
+779,False,False,False,False,False,False,False,False,False,False

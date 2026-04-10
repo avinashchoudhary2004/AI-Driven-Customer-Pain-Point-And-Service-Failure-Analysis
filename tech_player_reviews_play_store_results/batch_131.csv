@@ -1,0 +1,21 @@
+review_number,Asset Damage,Theft & Loss,Service Non-Fulfillment,Timing & Delays,Financial Extortion,Customer Support Failure,On ground staff Incompetence,Packing Material Quality,Vendor and Labor Behaviour,Inadequate Logistics and Resources
+641,True,False,False,False,False,False,False,False,False,False
+644,False,False,False,False,False,True,False,False,False,False
+646,False,False,True,False,True,True,False,False,True,False
+648,False,False,True,False,False,True,False,False,False,False
+649,False,False,False,False,False,False,False,False,False,False
+652,False,False,False,False,True,True,False,False,False,False
+654,False,False,False,False,False,True,False,False,False,False
+655,False,False,False,False,True,True,False,False,True,False
+656,False,True,False,False,False,False,True,False,True,False
+657,False,False,False,False,False,True,False,False,False,False
+658,False,False,True,False,True,False,False,False,True,False
+660,True,False,False,False,False,True,False,False,True,False
+662,False,False,True,False,False,True,False,False,False,False
+671,False,True,False,False,False,True,False,False,False,False
+672,False,True,False,False,False,True,False,False,False,False
+673,False,False,False,False,False,True,False,False,False,False
+674,True,True,False,True,False,True,True,False,True,False
+675,False,False,False,True,True,False,True,False,True,False
+676,True,True,False,False,False,True,False,False,False,False
+677,True,False,False,True,False,True,True,False,False,False

@@ -1,0 +1,21 @@
+review_number,Asset Damage,Theft & Loss,Service Non-Fulfillment,Timing & Delays,Financial Extortion,Customer Support Failure,On ground staff Incompetence,Packing Material Quality,Vendor and Labor Behaviour,Inadequate Logistics and Resources
+3415,False,False,False,False,False,False,False,False,False,False
+3418,False,False,False,False,False,False,False,False,False,False
+3419,False,False,False,True,True,False,False,False,False,False
+3421,False,False,False,False,False,True,False,False,False,False
+3422,True,False,False,False,False,True,False,False,False,False
+3424,False,False,False,False,False,False,False,False,False,False
+3431,False,False,False,False,False,True,False,False,False,False
+3432,False,False,False,False,False,True,False,False,True,False
+3436,False,False,False,True,False,True,False,False,False,False
+3439,False,False,False,True,True,False,True,False,True,False
+3442,False,False,False,False,False,True,False,False,False,False
+3444,False,False,False,False,True,True,False,False,False,False
+3447,False,False,False,False,False,False,False,False,False,False
+3451,False,False,True,False,False,False,False,False,False,False
+3452,False,False,False,False,False,False,False,False,False,False
+3453,False,False,False,False,False,True,True,False,False,False
+3454,False,False,False,False,False,True,False,False,False,False
+3455,False,False,True,False,False,False,False,False,False,False
+3458,False,False,False,False,False,False,False,False,False,False
+3467,False,False,False,True,False,True,False,False,False,True

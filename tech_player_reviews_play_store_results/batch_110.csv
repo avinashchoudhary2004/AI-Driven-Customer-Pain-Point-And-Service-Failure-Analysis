@@ -1,0 +1,21 @@
+review_number,Asset Damage,Theft & Loss,Service Non-Fulfillment,Timing & Delays,Financial Extortion,Customer Support Failure,On ground staff Incompetence,Packing Material Quality,Vendor and Labor Behaviour,Inadequate Logistics and Resources
+2084,False,False,False,False,False,False,False,False,False,False
+2090,True,False,False,False,False,True,False,False,False,False
+2093,False,False,False,True,False,False,False,False,False,True
+2105,False,False,False,False,False,True,False,False,False,False
+2124,False,False,False,False,False,False,False,False,False,False
+2133,False,False,False,True,False,True,False,False,False,False
+2136,False,False,False,False,False,False,True,False,False,False
+2156,False,False,False,False,True,True,False,False,False,False
+2159,False,False,False,True,False,False,False,False,False,False
+2161,False,False,False,False,False,True,False,False,False,False
+2167,False,False,False,True,False,False,False,True,True,False
+2173,False,False,False,False,False,True,True,False,False,False
+2178,False,False,False,False,False,True,False,False,False,False
+2179,False,False,False,False,False,True,False,False,False,False
+2181,False,False,False,False,False,True,False,False,False,False
+2182,True,False,False,True,False,False,False,False,False,False
+2184,True,False,False,False,True,False,True,False,False,False
+2185,False,False,False,False,True,False,False,False,False,False
+2186,False,False,False,False,False,True,False,False,False,False
+2188,False,False,False,False,True,True,False,False,False,False

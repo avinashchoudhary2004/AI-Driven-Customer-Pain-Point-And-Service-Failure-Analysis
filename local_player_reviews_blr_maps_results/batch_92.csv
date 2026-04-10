@@ -1,0 +1,21 @@
+review_number,Asset Damage,Theft & Loss,Service Non-Fulfillment,Timing & Delays,Financial Extortion,Customer Support Failure,On ground staff Incompetence,Packing Material Quality,Vendor and Labor Behaviour,Inadequate Logistics and Resources
+1820,False,False,False,False,False,False,False,False,False,False
+1821,False,False,True,False,False,True,False,False,False,False
+1822,False,True,False,False,False,False,False,False,False,False
+1823,True,False,False,False,False,True,False,False,True,False
+1824,False,True,False,False,False,False,True,False,True,False
+1825,True,False,False,False,True,True,False,False,False,False
+1826,False,False,True,False,False,True,False,False,False,False
+1827,True,False,False,False,False,False,False,False,True,False
+1828,False,False,False,True,False,False,False,False,False,False
+1829,False,False,False,False,True,False,False,False,True,False
+1830,True,False,False,False,True,False,True,True,False,False
+1831,True,False,False,False,True,False,False,False,False,False
+1832,False,True,False,False,False,False,False,False,False,False
+1833,False,False,True,False,False,True,False,False,False,True
+1834,True,False,False,False,True,True,False,False,False,False
+1835,False,True,False,False,True,False,False,False,False,False
+1836,True,True,False,False,False,True,False,False,False,False
+1837,False,True,False,False,False,True,False,False,False,False
+1838,True,False,False,False,False,True,True,False,False,True
+1839,True,False,False,False,True,True,True,False,False,False

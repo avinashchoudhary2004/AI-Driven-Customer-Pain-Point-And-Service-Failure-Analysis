@@ -1,0 +1,21 @@
+review_number,Asset Damage,Theft & Loss,Service Non-Fulfillment,Timing & Delays,Financial Extortion,Customer Support Failure,On ground staff Incompetence,Packing Material Quality,Vendor and Labor Behaviour,Inadequate Logistics and Resources
+1020,False,False,False,False,True,False,False,False,False,False
+1021,False,False,False,False,True,False,False,False,False,False
+1022,False,False,False,False,False,False,False,False,True,False
+1023,True,False,False,False,False,True,False,False,False,False
+1024,False,False,False,False,False,False,False,False,False,False
+1025,True,False,False,False,False,True,False,False,False,False
+1026,False,False,False,False,False,True,False,False,False,False
+1027,False,False,False,False,False,False,False,False,False,False
+1028,False,False,False,False,False,True,False,False,False,False
+1029,False,False,False,False,False,True,False,False,False,False
+1030,True,False,False,True,True,True,True,True,True,True
+1031,False,False,False,False,False,False,False,False,False,False
+1032,True,False,False,False,False,True,True,False,False,False
+1033,True,False,False,False,False,True,False,False,False,False
+1034,False,False,False,False,False,False,False,False,False,False
+1035,False,False,False,False,False,False,False,False,False,False
+1036,True,False,False,False,True,True,False,False,True,False
+1037,False,False,False,False,False,True,False,False,False,False
+1038,True,False,True,False,True,True,True,False,False,True
+1039,False,False,False,False,False,False,False,False,False,False

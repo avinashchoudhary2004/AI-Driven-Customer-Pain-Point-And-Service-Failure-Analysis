@@ -1,0 +1,21 @@
+review_number,Asset Damage,Theft & Loss,Service Non-Fulfillment,Timing & Delays,Financial Extortion,Customer Support Failure,On ground staff Incompetence,Packing Material Quality,Vendor and Labor Behaviour,Inadequate Logistics and Resources
+3500,True,True,True,False,False,True,True,False,False,False
+3501,False,True,False,True,False,True,False,False,True,False
+3502,True,False,False,True,False,True,False,False,False,False
+3503,True,False,True,False,False,False,True,False,False,False
+3504,False,False,False,True,True,False,True,False,True,False
+3505,False,False,False,True,False,False,False,False,True,False
+3506,False,False,False,True,False,True,False,False,False,False
+3507,True,False,False,True,True,False,True,False,True,False
+3508,False,True,False,False,True,False,False,False,False,False
+3509,True,False,False,False,False,False,True,False,False,False
+3510,False,False,False,True,False,False,False,False,False,False
+3511,False,False,False,True,True,False,False,False,True,False
+3512,True,False,False,False,False,False,True,False,True,False
+3513,False,True,False,False,False,False,True,True,False,True
+3514,True,True,False,False,True,False,True,False,True,False
+3515,False,True,False,False,True,False,False,False,True,False
+3516,False,True,False,False,False,False,False,False,False,False
+3517,False,True,True,True,False,False,True,False,True,False
+3518,True,True,False,False,True,False,True,False,False,False
+3519,False,False,True,False,False,False,False,False,True,False

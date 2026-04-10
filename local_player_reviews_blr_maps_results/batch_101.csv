@@ -1,0 +1,21 @@
+review_number,Asset Damage,Theft & Loss,Service Non-Fulfillment,Timing & Delays,Financial Extortion,Customer Support Failure,On ground staff Incompetence,Packing Material Quality,Vendor and Labor Behaviour,Inadequate Logistics and Resources
+2000,False,False,False,True,False,True,False,False,False,False
+2001,False,False,False,False,False,False,False,True,False,True
+2002,False,False,False,False,False,False,False,False,False,False
+2003,True,True,False,False,False,True,False,False,False,False
+2004,False,False,False,False,False,True,True,False,False,False
+2005,False,True,False,False,False,True,False,False,False,False
+2006,True,False,False,False,False,False,False,False,False,True
+2007,True,False,False,False,False,False,False,False,False,False
+2008,False,False,False,False,True,False,False,False,False,False
+2009,False,False,False,False,False,False,False,False,True,False
+2010,True,True,False,False,True,False,False,False,False,False
+2011,True,False,False,False,False,True,False,True,False,False
+2012,False,False,True,False,False,True,False,False,False,False
+2013,True,True,False,False,False,False,True,False,False,False
+2014,True,False,False,False,True,True,True,False,False,False
+2015,True,False,True,False,True,True,True,False,True,False
+2016,False,False,False,False,False,True,True,False,False,False
+2017,False,False,False,False,True,True,False,False,False,False
+2018,True,False,False,False,False,True,False,False,False,False
+2019,False,False,False,False,True,False,False,False,False,False

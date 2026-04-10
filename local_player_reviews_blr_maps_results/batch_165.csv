@@ -1,0 +1,21 @@
+review_number,Asset Damage,Theft & Loss,Service Non-Fulfillment,Timing & Delays,Financial Extortion,Customer Support Failure,On ground staff Incompetence,Packing Material Quality,Vendor and Labor Behaviour,Inadequate Logistics and Resources
+3280,False,False,False,False,False,False,False,False,False,True
+3281,True,True,False,True,True,False,False,False,False,False
+3282,True,False,False,False,True,False,False,False,False,False
+3283,False,False,False,True,False,True,False,False,False,False
+3284,False,False,False,True,True,False,False,False,False,False
+3285,True,False,False,False,False,True,False,False,True,False
+3286,False,False,True,True,True,False,True,False,True,True
+3287,True,False,False,False,True,False,True,False,False,False
+3288,True,False,False,True,True,False,True,False,False,False
+3289,True,False,False,True,True,True,True,False,False,True
+3290,False,False,False,False,True,False,False,False,False,False
+3291,True,False,False,False,False,False,False,False,False,False
+3292,True,True,False,False,False,True,False,False,False,False
+3293,False,False,False,False,False,False,False,False,False,False
+3294,False,False,False,False,False,True,False,False,False,False
+3295,True,False,False,True,False,True,True,True,False,False
+3296,False,False,False,True,False,True,True,True,False,False
+3297,False,True,False,True,False,False,False,False,False,False
+3298,False,False,True,True,False,False,False,False,False,False
+3299,False,False,False,False,False,False,False,False,False,True

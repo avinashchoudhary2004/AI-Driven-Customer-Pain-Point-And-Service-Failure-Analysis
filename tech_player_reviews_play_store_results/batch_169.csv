@@ -1,0 +1,21 @@
+review_number,Asset Damage,Theft & Loss,Service Non-Fulfillment,Timing & Delays,Financial Extortion,Customer Support Failure,On ground staff Incompetence,Packing Material Quality,Vendor and Labor Behaviour,Inadequate Logistics and Resources
+1930,True,False,False,False,False,False,False,False,False,False
+1940,False,False,True,True,True,False,False,False,False,False
+1946,False,False,False,False,False,False,False,False,False,False
+1949,True,False,False,True,True,False,False,False,True,False
+1951,False,False,False,False,False,False,True,False,False,False
+1952,False,False,False,True,True,True,False,False,True,False
+1953,False,False,False,False,False,False,False,False,True,True
+1957,True,False,False,True,False,False,False,False,False,False
+1958,False,False,False,False,False,False,False,False,False,False
+1960,False,False,False,False,True,True,False,False,False,False
+1961,False,False,False,False,True,False,False,False,False,False
+1963,False,False,False,False,False,True,False,False,False,False
+1964,False,False,False,False,False,False,False,False,False,False
+1965,False,False,False,False,False,False,False,False,False,False
+1968,False,False,False,True,False,True,False,False,False,False
+1970,False,False,False,False,False,True,False,False,False,False
+1972,False,False,False,False,False,True,False,False,False,False
+1973,True,True,False,False,False,True,False,False,False,False
+1974,True,False,False,True,False,True,False,False,False,False
+1977,False,True,False,False,False,True,False,False,False,False

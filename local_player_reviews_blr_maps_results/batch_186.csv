@@ -1,0 +1,21 @@
+review_number,Asset Damage,Theft & Loss,Service Non-Fulfillment,Timing & Delays,Financial Extortion,Customer Support Failure,On ground staff Incompetence,Packing Material Quality,Vendor and Labor Behaviour,Inadequate Logistics and Resources
+3700,False,False,False,True,False,False,False,False,False,True
+3701,True,False,False,True,True,False,False,False,False,False
+3702,True,False,False,False,False,False,True,False,True,False
+3703,False,False,False,True,False,True,False,False,False,True
+3704,False,False,False,False,False,False,False,True,False,False
+3705,True,False,False,False,False,True,False,False,False,False
+3706,False,False,False,False,False,True,False,False,False,False
+3707,False,True,False,False,False,False,False,False,False,False
+3708,True,False,False,False,False,True,False,False,True,False
+3709,True,True,False,True,False,False,False,False,False,False
+3710,False,False,False,True,False,True,False,False,False,False
+3711,False,True,False,False,False,False,False,False,False,False
+3712,False,False,False,True,False,True,False,False,False,False
+3713,False,True,False,False,False,False,False,False,False,False
+3714,False,False,False,True,False,True,False,False,False,False
+3715,False,False,False,False,False,False,False,False,False,False
+3716,True,False,False,False,True,True,False,False,True,True
+3717,True,False,False,False,False,True,False,False,True,True
+3718,True,False,False,False,False,True,True,True,True,False
+3719,False,False,False,True,False,False,False,False,False,True

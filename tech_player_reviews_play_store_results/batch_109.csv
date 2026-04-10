@@ -1,0 +1,21 @@
+review_number,Asset Damage,Theft & Loss,Service Non-Fulfillment,Timing & Delays,Financial Extortion,Customer Support Failure,On ground staff Incompetence,Packing Material Quality,Vendor and Labor Behaviour,Inadequate Logistics and Resources
+1945,False,False,False,False,False,True,False,False,False,False
+1950,False,False,False,False,False,True,False,False,False,False
+1955,False,False,False,True,False,False,False,False,True,True
+1956,False,True,False,False,False,False,False,False,False,False
+1959,True,False,False,False,False,False,True,False,False,False
+1966,True,True,False,False,False,False,False,False,False,False
+1967,False,True,False,False,False,True,False,False,False,False
+1982,False,True,False,False,False,True,False,False,False,False
+1993,False,False,False,False,True,True,False,False,True,False
+2000,False,True,False,False,False,True,False,False,False,False
+2004,False,False,False,False,False,False,False,False,False,False
+2014,False,False,False,True,False,True,False,False,False,False
+2025,True,True,False,False,False,True,False,False,False,False
+2045,False,False,False,False,False,False,False,False,False,False
+2048,False,False,False,True,False,True,True,True,False,True
+2053,False,False,True,False,False,True,False,False,False,False
+2056,False,False,False,False,True,True,False,False,True,False
+2066,False,False,False,False,False,True,False,False,False,False
+2068,True,False,False,False,False,True,True,False,False,False
+2075,False,False,True,False,False,True,False,False,False,False

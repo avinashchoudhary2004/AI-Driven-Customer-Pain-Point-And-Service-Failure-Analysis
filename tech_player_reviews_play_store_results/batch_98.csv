@@ -1,0 +1,21 @@
+review_number,Asset Damage,Theft & Loss,Service Non-Fulfillment,Timing & Delays,Financial Extortion,Customer Support Failure,On ground staff Incompetence,Packing Material Quality,Vendor and Labor Behaviour,Inadequate Logistics and Resources
+874,True,False,False,False,False,True,True,False,False,False
+883,True,False,False,True,False,False,True,False,True,False
+885,True,False,False,False,False,False,True,False,False,False
+888,False,False,False,False,False,False,False,False,False,False
+891,False,False,False,True,True,True,False,False,False,False
+892,True,False,False,False,False,False,True,False,False,False
+893,False,False,False,False,True,False,False,False,False,True
+894,False,False,True,True,False,True,False,False,False,False
+896,False,False,False,False,False,True,False,False,False,False
+907,False,False,True,True,True,False,False,False,False,False
+916,False,False,True,False,False,True,False,False,True,False
+918,False,False,False,False,True,True,False,False,False,False
+921,False,False,False,False,False,False,False,False,False,False
+924,False,False,False,False,False,False,False,False,False,False
+925,False,False,True,False,False,False,False,False,False,False
+927,False,False,False,True,False,True,False,False,False,False
+928,False,False,False,False,False,False,False,False,False,False
+935,False,False,False,False,True,False,False,False,False,False
+936,False,False,False,False,False,True,True,False,False,False
+949,False,False,False,False,True,True,False,False,False,False

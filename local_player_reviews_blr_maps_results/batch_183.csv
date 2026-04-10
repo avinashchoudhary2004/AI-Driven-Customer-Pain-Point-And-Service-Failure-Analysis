@@ -1,0 +1,21 @@
+review_number,Asset Damage,Theft & Loss,Service Non-Fulfillment,Timing & Delays,Financial Extortion,Customer Support Failure,On ground staff Incompetence,Packing Material Quality,Vendor and Labor Behaviour,Inadequate Logistics and Resources
+3640,False,True,False,False,False,False,False,False,False,False
+3641,False,True,True,False,True,False,False,False,False,False
+3642,False,False,False,False,False,False,True,False,False,False
+3643,False,False,False,False,False,False,False,False,False,False
+3644,False,False,True,False,False,False,False,False,True,False
+3645,False,False,False,False,False,False,False,False,False,False
+3646,False,False,True,False,False,True,False,False,False,False
+3647,False,False,True,False,False,False,False,True,True,False
+3648,False,False,False,False,True,False,False,False,False,False
+3649,False,False,False,False,False,False,False,False,False,False
+3650,True,False,False,False,False,False,False,False,False,False
+3651,True,False,False,False,True,False,False,False,True,False
+3652,False,False,False,False,False,True,False,False,False,False
+3653,False,False,True,True,True,False,False,False,False,True
+3654,True,False,False,False,True,False,False,False,True,False
+3655,True,False,False,False,False,False,False,False,False,False
+3656,False,False,True,False,True,True,False,False,False,False
+3657,False,False,False,False,False,False,False,False,False,False
+3658,True,False,False,False,False,False,True,False,False,False
+3659,True,False,False,False,True,True,True,False,False,True

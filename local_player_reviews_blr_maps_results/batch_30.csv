@@ -1,0 +1,21 @@
+review_number,Asset Damage,Theft & Loss,Service Non-Fulfillment,Timing & Delays,Financial Extortion,Customer Support Failure,On ground staff Incompetence,Packing Material Quality,Vendor and Labor Behaviour,Inadequate Logistics and Resources
+580,True,False,False,True,True,False,False,False,False,False
+581,True,False,False,True,True,True,True,True,True,True
+582,False,True,False,False,False,False,True,False,True,False
+583,False,False,False,False,True,True,False,False,True,False
+584,True,False,False,False,False,True,True,False,False,False
+585,True,True,False,False,True,False,False,False,False,False
+586,False,False,False,False,True,False,False,False,False,False
+587,True,False,False,True,False,True,True,False,False,False
+588,False,False,False,False,False,False,True,False,True,False
+589,True,False,False,True,False,True,True,False,True,False
+590,False,False,False,False,False,False,False,False,True,False
+591,True,False,False,False,True,True,False,False,True,False
+592,False,False,True,False,False,True,False,False,True,False
+593,False,True,True,False,True,True,False,True,True,True
+594,False,False,True,False,False,False,False,False,True,False
+595,False,False,False,False,True,True,False,False,True,False
+596,True,False,False,False,False,True,False,False,False,False
+597,True,False,False,True,False,True,True,False,False,False
+598,False,False,True,False,True,True,False,False,True,False
+599,False,False,True,False,True,False,False,False,False,True

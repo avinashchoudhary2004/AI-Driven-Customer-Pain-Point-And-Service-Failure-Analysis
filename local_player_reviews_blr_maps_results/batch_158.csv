@@ -1,0 +1,21 @@
+review_number,Asset Damage,Theft & Loss,Service Non-Fulfillment,Timing & Delays,Financial Extortion,Customer Support Failure,On ground staff Incompetence,Packing Material Quality,Vendor and Labor Behaviour,Inadequate Logistics and Resources
+3140,False,True,False,False,False,False,False,False,False,False
+3141,False,True,False,False,False,True,False,False,False,False
+3142,True,False,False,False,False,True,False,False,False,False
+3143,True,True,False,False,False,False,False,False,False,False
+3144,True,False,False,False,False,True,True,False,False,False
+3145,True,True,False,False,False,True,True,True,True,True
+3146,False,False,True,True,True,False,False,False,False,False
+3147,True,True,False,True,True,True,False,False,False,False
+3148,False,True,False,False,False,False,False,False,False,False
+3149,False,False,False,False,False,False,True,False,False,False
+3150,True,False,True,True,False,False,True,False,False,False
+3151,False,False,False,False,False,False,True,False,False,False
+3152,True,False,False,False,False,True,False,False,False,False
+3153,False,True,False,False,False,False,False,False,False,False
+3154,True,False,False,False,False,True,False,True,False,False
+3155,True,False,False,False,True,False,True,True,True,True
+3156,False,False,True,False,False,True,False,False,False,False
+3157,False,False,True,False,True,False,False,False,True,False
+3158,False,False,False,False,False,False,False,False,False,False
+3159,False,False,False,False,False,False,False,False,False,False

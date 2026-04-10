@@ -1,0 +1,21 @@
+review_number,Asset Damage,Theft & Loss,Service Non-Fulfillment,Timing & Delays,Financial Extortion,Customer Support Failure,On ground staff Incompetence,Packing Material Quality,Vendor and Labor Behaviour,Inadequate Logistics and Resources
+1933,False,False,False,False,False,False,False,False,False,False
+1934,False,False,False,False,False,True,False,False,False,False
+1935,False,False,False,False,False,False,False,False,False,False
+1938,True,False,False,False,True,True,False,False,False,False
+1948,False,False,False,False,False,False,False,False,True,False
+1969,False,False,False,False,False,False,False,False,False,False
+1971,True,False,False,True,False,True,True,False,False,True
+1976,True,False,False,False,False,True,False,False,True,False
+1978,True,False,False,False,True,True,False,False,False,False
+1985,False,False,False,True,False,True,False,False,False,False
+1986,False,False,False,False,True,True,False,False,False,False
+1995,False,False,False,True,False,False,False,False,True,False
+2016,True,False,False,False,True,True,False,False,False,False
+2017,False,False,False,False,False,True,False,False,False,False
+2031,False,False,False,False,True,False,False,False,True,False
+2039,False,False,False,False,False,True,False,False,False,False
+2041,False,False,False,True,False,False,False,False,False,False
+2070,False,False,False,False,False,False,True,False,False,False
+2071,False,False,False,False,False,True,False,False,False,False
+2081,False,False,False,False,False,True,False,False,False,False

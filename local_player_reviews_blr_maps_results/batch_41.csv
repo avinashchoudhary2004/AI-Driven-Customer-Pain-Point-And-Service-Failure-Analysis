@@ -1,0 +1,21 @@
+review_number,Asset Damage,Theft & Loss,Service Non-Fulfillment,Timing & Delays,Financial Extortion,Customer Support Failure,On ground staff Incompetence,Packing Material Quality,Vendor and Labor Behaviour,Inadequate Logistics and Resources
+800,False,False,False,False,False,False,True,False,False,False
+801,True,False,False,False,True,False,False,False,True,True
+802,True,False,False,False,False,True,False,False,False,False
+803,False,False,True,True,True,True,False,False,True,False
+804,False,False,True,True,True,True,False,False,True,True
+805,True,False,False,True,False,True,False,False,True,True
+806,True,False,False,False,True,True,False,False,False,False
+807,False,True,True,True,True,True,False,False,True,True
+808,False,False,False,False,False,True,False,False,False,False
+809,True,False,False,False,True,True,True,False,True,False
+810,False,False,False,False,True,True,False,False,True,False
+811,True,False,False,False,False,True,False,False,False,False
+812,True,False,True,False,False,True,False,False,False,False
+813,True,False,True,False,True,True,False,False,False,False
+814,True,False,True,True,False,True,True,False,True,False
+815,True,True,True,False,True,True,False,False,False,False
+816,True,False,False,False,False,True,False,False,False,False
+817,False,False,False,True,True,True,False,True,False,True
+818,True,True,True,False,False,True,False,False,False,False
+819,True,False,False,True,True,True,True,True,True,False

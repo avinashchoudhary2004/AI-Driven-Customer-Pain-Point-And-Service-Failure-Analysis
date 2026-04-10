@@ -1,0 +1,21 @@
+review_number,Asset Damage,Theft & Loss,Service Non-Fulfillment,Timing & Delays,Financial Extortion,Customer Support Failure,On ground staff Incompetence,Packing Material Quality,Vendor and Labor Behaviour,Inadequate Logistics and Resources
+500,True,False,False,False,False,False,False,False,False,False
+501,True,False,False,False,False,False,True,False,False,False
+502,False,False,True,False,False,True,False,False,False,False
+503,False,False,True,False,False,False,False,False,False,False
+504,True,False,False,False,False,False,False,False,False,False
+505,False,False,False,False,False,False,False,False,False,False
+506,False,False,False,False,True,False,False,False,False,False
+507,False,False,False,False,False,False,False,False,False,False
+508,False,False,False,False,False,False,False,True,False,False
+509,False,False,False,False,False,False,False,False,False,False
+510,False,True,False,False,False,True,False,False,False,False
+511,True,False,False,False,False,False,False,False,False,False
+512,False,False,True,False,False,False,False,False,False,False
+513,False,False,False,False,False,True,True,False,False,False
+514,True,False,False,False,False,False,True,False,False,False
+515,False,False,False,True,False,False,True,True,False,True
+516,False,True,False,False,False,False,True,True,False,False
+517,False,False,False,False,False,False,True,False,False,False
+518,False,False,False,True,False,False,False,False,False,True
+519,False,False,False,False,False,False,False,False,False,False
